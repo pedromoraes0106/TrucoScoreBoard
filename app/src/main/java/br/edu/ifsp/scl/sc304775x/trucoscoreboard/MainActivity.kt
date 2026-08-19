@@ -62,6 +62,7 @@ class MainActivity : AppCompatActivity() {
             pontosA += valorTruco
 
             if (pontosA >= 12){
+                pontosA = 12
                 scoreA.text = "12"
                 resultado.text = "EQUIPE A VENCEU 🏆"
 
@@ -94,6 +95,7 @@ class MainActivity : AppCompatActivity() {
             pontosB += valorTruco
 
             if (pontosB >= 12){
+                pontosB = 12
                 scoreB.text = "12"
                 resultado.text = "EQUIPE B VENCEU 🏆"
 
